@@ -1,0 +1,6 @@
+**/node_modules/
+**/dist/
+backend/database.sqlite
+backend/.env
+.DS_Store
+Thumbs.db
